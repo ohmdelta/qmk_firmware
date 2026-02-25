@@ -2,7 +2,7 @@
     "manufacturer": "Keychron",
     "maintainer": "Joe",
     "bootloader": "stm32-dfu",
-    "community_layouts": ["tkl_ansi"],
+    "community_layouts": ["tkl_ansi", "tkl_iso"],
     "diode_direction": "ROW2COL",
     "eeprom": {
         "wear_leveling": {
